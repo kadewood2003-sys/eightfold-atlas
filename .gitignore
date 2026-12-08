@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies & package caches
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Temporary, cache, and log files
+*.log
+*.tmp
+*.bak
+*.swp
+tmp/
+.tmp/
+.cache/
+
+# Editor settings
+.vscode/
+.idea/
